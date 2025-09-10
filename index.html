@@ -5,7 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>CSS Basics Lab – Layout & Typography</title>
   <!-- TODO 0: Link the styles CSS first. -->
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* TODO 1: 
+      - Apply a global box-sizing reset using the universal selector (hint use * selector).
+    */
+    * {
+      box-sizing: border-box;
+    }
 
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      background-color: var(--bg);
+      color: #111827;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 1rem;
+    }
+
+    .site-header, .site-footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: var(--card);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .site-footer {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .card {
+      background-color: var(--card);
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    h1, h2, h3 {
+      color: var(--brand);
+    }
+
+    /* Additional styles for sections can go here */
+  </style>
 </head>
 <body>
   <header class="site-header">
